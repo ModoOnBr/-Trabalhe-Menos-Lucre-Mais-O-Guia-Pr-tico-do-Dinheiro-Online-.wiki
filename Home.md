@@ -24,10 +24,10 @@
         <p>✔️ Marketing de Afiliados<br>✔️ Venda de Infoprodutos<br>✔️ Renda com Redes Sociais<br>✔️ Dropshipping e Muito Mais!</p>
         <a href="#comprar" class="btn">Adquirir Agora</a>
     </section>
-    <section id="comprar">
+    <section id="comprar">  
         <h2>Garanta seu Acesso Imediato!</h2>
         <p>Apenas <strong>R$ 14,90</strong> e comece a lucrar online hoje mesmo!</p>
-        <a href="https://pagamentoplataforma.com/exemplo" class="btn">Comprar Agora</a>
+        <a href="https://pay.kiwify.com.br/iNKQubY" class="btn">Comprar Agora</a>
     </section>
     <footer>
         &copy; 2025 Trabalhe Menos, Lucre Mais | Todos os direitos reservados.
